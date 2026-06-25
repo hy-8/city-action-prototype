@@ -1,0 +1,40 @@
+# Godot 4+ specific ignores
+# https://docs.godotengine.org/en/stable/tutorials/best_practices/version_control.html
+
+# Godot editor / import caches. The .import/ folder is created the first time
+# the editor opens the project. Both are safe to regenerate.
+.godot/
+.import/
+
+# Imported translations are auto-generated from CSV files.
+*.translation
+
+# Export presets / local-only editor config.
+export.cfg
+export_presets.cfg
+.editorconfig
+
+# Mono / .NET artifacts (project is GDScript-only).
+.mono/
+mono_crash.*.json
+*.user
+
+# Godot-generated debug / session files.
+data_*/
+godot.log
+godot.err
+
+# OS / editor cruft.
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local secrets / environment (defense in depth — none exist today, but if you
+# add a 3rd-party API later, put keys here, not in code).
+.env
+.env.local
+secrets.gd
